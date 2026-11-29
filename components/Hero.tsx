@@ -22,7 +22,7 @@ export default function Hero() {
 
   return (
     <section className="relative flex min-h-screen items-center justify-center text-white">
-      <Image src="https://picsum.photos/seed/herovenue/1920/1080" alt="" fill priority sizes="100vw" className="object-cover" />
+      <Image src="/venues/hero.jpg" alt="" fill priority sizes="100vw" className="object-cover" />
       <div className="absolute inset-0 bg-linear-to-b from-navy/80 via-navy/60 to-navy/90" />
       <div className="relative z-10 mx-auto max-w-4xl px-5 pt-24 text-center">
         <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="mb-4 text-sm uppercase tracking-[0.3em] text-gold">

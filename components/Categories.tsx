@@ -4,10 +4,10 @@ import FadeIn from "./FadeIn";
 import { useApp } from "./AppProvider";
 
 const cats = [
-  { name: "Wedding", seed: "wedcat", blurb: "Palaces, lawns and beaches" },
-  { name: "Corporate", seed: "corpcat", blurb: "Offsites, launches, meets" },
-  { name: "Party", seed: "partycat", blurb: "Birthdays and celebrations" },
-  { name: "Conference", seed: "confcat", blurb: "Auditoriums and expos" },
+  { name: "Wedding", img: "/venues/palace.jpg", blurb: "Palaces, lawns and beaches" },
+  { name: "Corporate", img: "/venues/summit.jpg", blurb: "Offsites, launches, meets" },
+  { name: "Party", img: "/venues/loft.jpg", blurb: "Birthdays and celebrations" },
+  { name: "Conference", img: "/venues/atrium.jpg", blurb: "Auditoriums and expos" },
 ];
 
 export default function Categories() {
@@ -25,7 +25,7 @@ export default function Categories() {
               onClick={() => { setFilters({ eventType: c.name }); scrollTo("explorer"); }}
               className="group relative block h-80 w-full overflow-hidden rounded-2xl text-left"
             >
-              <Image src={`https://picsum.photos/seed/${c.seed}/600/800`} alt="" fill sizes="(min-width:1024px) 25vw, 50vw"
+              <Image src={c.img} alt="" fill sizes="(min-width:1024px) 25vw, 50vw"
                 className="object-cover transition duration-700 group-hover:scale-110" />
               <div className="absolute inset-0 bg-linear-to-t from-navy/90 to-transparent" />
               <div className="absolute bottom-5 left-5 text-white">
